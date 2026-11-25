@@ -1,0 +1,9 @@
+version: "1.0"
+info:
+  model: int-scaffold
+packages:
+- name: IWHITestsProject
+  gitServerName: github_fabien
+  gitUrl: https://github.com/fabien-sanglier-ibm
+  gitUsername: fabien-sanglier-ibm
+  gitBranch: main
