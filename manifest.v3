@@ -14,12 +14,12 @@
   <null name="listACL"/>
   <value name="webappLoad">yes</value>
   <value name="reloadWithDependentPackage">yes</value>
-  <value name="build">2</value>
+  <value name="build">3</value>
   <null name="description"/>
   <value name="created_date">25-11-2026 19:16:14 GMT</value>
   <null name="extendedProperties"/>
   <value name="target_server_version">12.1.0.0</value>
   <value name="isProjectPackage">true</value>
-  <value name="lastUpdated">2026-11-25T19:16:19.756718518Z</value>
+  <value name="lastUpdated">2026-12-22T00:21:06.967150839Z</value>
   <value name="creator">Fabien Sanglier</value>
 </Values>
