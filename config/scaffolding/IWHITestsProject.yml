@@ -7,3 +7,16 @@ packages:
   gitUrl: https://github.com/fabien-sanglier-ibm
   gitUsername: fabien-sanglier-ibm
   gitBranch: main
+services:
+- serviceName: project.iwhitests.integrations:MyFirstFlow
+  packages:
+  - name: IWHITestsProject
+    version: "1.0"
+- serviceName: pub.flow:debugLog
+  packages:
+  - name: WmPublic
+    version: 12.1.0.0.1351
+- serviceName: project.iwhitests.streaming.connections:EmbeddedMessaging
+  packages:
+  - name: IWHITestsProject
+    version: "1.0"
