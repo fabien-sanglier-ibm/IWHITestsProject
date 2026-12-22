@@ -45,9 +45,8 @@
   <value name="retry_max">0</value>
   <value name="retry_interval">0</value>
   <record name="node_hints" javaclass="com.wm.util.Values">
-    <value name="createdBy">fabien.sanglier</value>
-    <value name="createdDate">2026-12-22T00:21:46.943314992Z</value>
-    <value name="lastModifiedDate">2026-12-22T00:21:46.943314992Z</value>
+    <value name="lastModifiedBy">fabien.sanglier</value>
+    <value name="lastModifiedDate">2026-12-22T00:22:44.650523152Z</value>
     <value name="displayName">MyFirstFlow</value>
     <value name="description"></value>
     <record name="stepNodeHints" javaclass="com.wm.util.Values">
@@ -64,6 +63,12 @@
           <value name="serviceName">pub.flow:debugLog</value>
           <value name="transformerSupport">true</value>
         </record>
+        <number name="ui_step_index" type="Long">1</number>
+        <value name="nodePathNew">0</value>
+        <number name="nodeIndex" type="Long">0</number>
+        <number name="lineNumberForDebug" type="Long">1</number>
+        <null name="mapSet"/>
+        <null name="outputMapSet"/>
       </record>
     </record>
     <value name="modifiedBy">fabien.sanglier</value>
